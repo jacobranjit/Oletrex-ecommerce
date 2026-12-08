@@ -1,7 +1,7 @@
 {
   "v": 12,
   "name": "Oletrex Microservices",
-  "description": "API collection for the learn-microservices repo. Base URLs are collection variables (defaults: local ports from application.properties). Requests run top to bottom as a flow.",
+  "description": "API collection for the Oletrex-ecommerce repo. Base URLs are collection variables (defaults: local ports from application.properties). Requests run top to bottom as a flow.",
   "folders": [
     {
       "v": 12,

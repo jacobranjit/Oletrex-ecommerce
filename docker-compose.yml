@@ -14,6 +14,10 @@
 # (postgres 0.5 + product, inventory, order 3 x 1 + customer, auth 2 x 0.75), 6.0 GB while the seed profile runs.
 # Limits are caps, not reservations: at rest the whole stack uses about 1.3 GB.
 
+# Fixed project name, so the network and the postgres-data volume keep their names
+# (learn-microservices_*) even if the checkout folder is renamed.
+name: learn-microservices
+
 x-java-service: &java-service
   restart: unless-stopped
   environment: &java-env
