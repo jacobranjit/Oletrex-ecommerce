@@ -29,3 +29,6 @@ replay_pid*
 
 ### Local environment overrides ###
 .env
+
+### Personal learning notes, diagrams and concept explainers (never committed) ###
+scrap/
